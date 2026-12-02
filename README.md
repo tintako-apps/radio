@@ -13,13 +13,14 @@ Internet radio made for E Ink: black and white, no animations, no account.
 - Advanced search that combines several criteria
 - Favorites with their own search; the station that plays is a black row
 - Add your own stream link with the black +, typed in or scanned from a QR code (with a flashlight for dark rooms)
-- Open a playlist link (.pls, .m3u) from your browser or files: Radio fills in the link, and you add it with ✓
+- Open a playlist link (.pls, .m3u) from your browser or files: Radio fills in the link, and you add it with Save to favorites
 
 Stations come from the public [Radio Browser](https://www.radio-browser.info) directory. It isn't ours and we don't update it. If a station is missing or its link doesn't work, add your own link with +.
 
 **Listening**
-- Keeps playing with the phone locked
-- Sleep timer: 30, 60 or 90 minutes
+- Keeps playing with the phone locked; if the network drops, Radio waits for it and goes on playing by itself
+- Sleep timer: 30, 60 or 90 minutes from when you start listening
+- The volume keys move one screen in every list
 - A play button in the car, on headphones or in a navigation app starts your favorites from the station you heard last
 - Your favorites and own links stay available without internet
 

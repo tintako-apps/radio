@@ -1,6 +1,6 @@
 # Radio — Privacy Policy
 
-Effective 21 November 2026 · Radio 3.0
+Effective 29 November 2026 · Radio 3.2
 
 ## The short version
 Radio collects no personal data. There are no accounts, ads, analytics or crash reports, it doesn't use Google services, and it has no server of its own. What you save stays on your phone. To play radio, the app connects directly to the services listed below, which see your IP address like any website.
@@ -34,6 +34,12 @@ Something leaves the phone only when you use a feature that needs it: browsing o
 - **Speakers on your Wi-Fi (Sonos, DLNA):** only while Audio output is open and while a speaker plays; the speaker gets the address and title of the station, and fetches the audio itself.
 
 Each of them sees your IP address, like any website. Nothing is shared with anyone else, and nothing passes through Tintako.
+
+## Playlists from other apps
+When you open a playlist link (.m3u, .m3u8, .pls) from another app, Radio downloads it from the server in the link.
+
+## Your country
+The Countries list starts with your country, read from the SIM card, the network or the phone's language. It doesn't leave the phone.
 
 ## Legal basis (EU/EEA and UK)
 Tintako doesn't process your personal data. The connections above happen at your request, to provide the feature you use; each service handles your IP address under its own terms.
